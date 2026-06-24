@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Home</title>
+	<meta name="description" content="Waqar Ahmad Portfolio - Web Developer and Designer">
+	<meta name="keywords" content="Waqar Ahmad, Web Developer, Portfolio, Frontend Developer">
+	<meta name="author" content="Waqar Ahmad">
+
+	<!---bootstrap file---->
+	<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+	<!---font icon------>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<!----style css file---->
+	<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+	
+
+
+<nav class="navbar navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+    		<img src="assets/image/image99.png" alt="logo">
+    </a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Offcanvas (Left Side) -->
+    <div class="offcanvas offcanvas-start bg-dark text-white" tabindex="-1" id="offcanvasNavbar">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title"><img class="imh" src="assets/image/image99.png" alt="logo"></h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#resume">Resume</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#portfolio">Portfolio</a>
+          </li>
+				<li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+
+              <!-- Sub Dropdown -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="#">More Options</a>
+                <ul class="dropdown-menu dropdown-menu-dark">
+                  <li><a class="dropdown-item" href="#">Sub 1</a></li>
+                  <li><a class="dropdown-item" href="#">Sub 2</a></li>
+                  <li><a class="dropdown-item" href="#">Sub 3</a></li>
+                </ul>
+              </li>
+              <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="hero" style="background-image: url('assets/image/banners-2.jpg');">
+	<div class="container" style="height:100vh;">
+  <div class="row justify-content-center align-items-center h-100">
+<div class="col-lg-8 text-center align-items-center">
+	<div class="name-tr">
+<h2 class="head">Hi, I'm Waqar</h2>
+<p class="paira">
+I'm a 
+<span class="typed" data-typed-items="Designer, Developer, Freelancer, Photographer"></span>
+</p>
+</div>
+<div class="social-links">
+<a href="https://x.com/waqar_9005"><i class="bi bi-twitter-x"></i></a>
+<a href="https://www.facebook.com/profile.php?id=100083102063645"><i class="bi bi-facebook"></i></a>
+<a href="https://www.instagram.com/waqar_9005/" target="		blank">
+	<i class="bi bi-instagram"></i>
+</a>
+<a href="https://www.linkedin.com/in/vakar-ahmad-5a8828383?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="bi bi-linkedin"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<section id="about" class="about-us">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12 mb-5">
+				<div class="about-main">
+					<div class="h5">
+						<h5>About us</h5>
+					</div>
+					<h1 class="main-head">About Me</h1>
+					<p>I’m a passionate Frontend Developer specializing in creating modern, responsive, and user-friendly web experiences. I love turning creative ideas into clean, functional designs using the latest web technologies.</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="row">
+			<div class="col-md-4">
+				<div class="image-box">
+					<!-- Image -->
+					<img src="assets/image/rede.png" class="profile-img" onclick="openImage()">
+
+					<!-- Popup -->
+					<div class="popup" id="popup" onclick="closeImage()">
+					<img src="assets/image/rede.png">
+					</div>
+
+					<div class="name-title">
+						<h3>Waqar Ahmad</h3>
+						<span class="role">Web Designer</span>
+
+						<div class="item-icon my-3">
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							<i class="fa-solid fa-star"></i>
+							4.8
+						</div>
+						<div class="line my-3"></div>
+						<div class="profile-start">
+							<div class="profile-items">
+								<h4>15</h4>
+								<p>Projects</p>
+							</div>
+							<div class="profile-items">
+								<h4>+1</h4>
+								<p>Years</p>
+							</div>
+							<div class="profile-items">
+								<h4>0</h4>
+								<p>Awards</p>
+							</div>
+						</div>
+								<div class="line my-3"></div>
+
+								<div class="resume1">
+
+									<a href="assets/image/cv.pdf" download class="btn">Download Resume</a>
+								</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-8">
+				<div class="about-us1 mb-4">
+					<h6 class="htuy">About Me</h6>
+				</div>
+				<div class="items-about">
+						<h2>Transforming Ideas into Digital Reality</h2>
+					<p>
+					Hi, I’m Waqar Ahmad, a dedicated web developer with a strong interest in designing clean and responsive websites. I specialize in front-end development using HTML, CSS, and Bootstrap. I focus on creating visually appealing and user-friendly designs that help businesses and individuals grow online.
+					</p>
+					<p>
+					I am Wakar Ahmad, a creative web developer passionate about building modern, responsive, and user-friendly websites. I love turning ideas into reality through clean and efficient code.
+					</p>
+				</div>
+			<div class="row mb-5">
+				<div class="col-md-6 mb-3">
+						<div class="exp-card">
+						  <div class="icon"><i class="fa-solid fa-briefcase"></i></div>
+  							<div class="text">
+    								<p class="title">EXPERIENCE</p>
+   											<h2>6 Months</h2>
+  							</div>
+							</div>
+				</div>
+				<div class="col-md-6 mb-3">
+						<div class="exp-card">
+						  <div class="icon"><i class="fa-solid fa-graduation-cap"></i></div>
+  							<div class="text">
+    								<p class="title">Degree</p>
+   											<h2>Bachelor of Science</h2>
+  							</div>
+							</div>
+				</div>
+				<div class="col-md-6 mb-3">
+						<div class="exp-card">
+						  <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+  							<div class="text">
+    								<p class="title">EXPERIENCE</p>
+   											<h2>1+ Years</h2>
+  							</div>
+							</div>
+				</div>
+				<div class="col-md-6 mb-3">
+						<div class="exp-card">
+						  <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+  							<div class="text">
+    								<p class="title">Email</p>
+   											<h2>vakar.tecc98@gmail.com</h2>
+  							</div>
+							</div>
+				</div>
+				<div class="col-md-6 mb-3">
+						<div class="exp-card">
+						  <div class="icon"><i class="fa-solid fa-phone"></i></div>
+  							<div class="text">
+    								<p class="title">Phone</p>
+   											<h2>+9005894413</h2>
+  							</div>
+							</div>
+				</div>
+				<div class="col-md-6 mb-3">
+						<div class="exp-card">
+						  <div class="icon"><i class="fa-solid fa-calendar-check"></i></div>
+  							<div class="text">
+    								<p class="title">Availability</p>
+   											<h2>Open to Work</h2>
+  							</div>
+							</div>
+				</div>
+			</div>
+			<div class="skills">
+				<h6 class="htuy">Core Skills</h6>
+					<h2>Transforming Ideas into Digital Reality</h2>
+			</div>
+			
+<div class="skill">
+  <div class="skill-header">
+    <span>HTML</span>
+    <span>95%</span>
+  </div>
+  <div class="bar">
+    <div class="progress" data-width="95%"></div>
+  </div>
+</div>
+
+<div class="skill">
+  <div class="skill-header">
+    <span>CSS</span>
+    <span>90%</span>
+  </div>
+  <div class="bar">
+    <div class="progress" data-width="90%"></div>
+  </div>
+</div>
+
+<div class="skill">
+  <div class="skill-header">
+    <span>JAVA SRCIPT</span>
+    <span>50%</span>
+  </div>
+  <div class="bar">
+    <div class="progress" data-width="80%"></div>
+  </div>
+</div>
+
+<div class="skill">
+  <div class="skill-header">
+    <span>PHOTOSHOP</span>
+    <span>85%</span>
+  </div>
+  <div class="bar">
+    <div class="progress" data-width="85%"></div>
+  </div>
+</div>
+
+
+			</div>
+		</div>		
+	</div>
+</section>
+
+ <!-- RESUME SECTION -->
+  <section class="resume-section" id="resume">
+    <div class="container">
+
+     <div class="col-md-12 mb-5">
+				<div class="about-main">
+					<div class="h5">
+						<h5>Resume</h5>
+					</div>
+					<h2 class="main-head">Resume</h2>
+					<p>Frontend Developer with 4+ years of experience in building responsive, user-friendly websites using HTML, CSS, JavaScript, WordPress, Shopify, and Angular. Skilled in translating design concepts into high-quality code with a strong focus on performance, usability, and modern UI/UX practices.</p>
+				</div>
+			</div>
+
+      <div class="row g-4">
+
+        <!-- Education -->
+        <div class="col-lg-6">
+          <div class="resume-card">
+            <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+
+            <div class="resume-item">
+              <span class="year">2024 - 2027</span>
+              <h4>Bachelor’s Degree in Computer Science</h4>
+              <p>Allahabad University, India</p>
+            </div>
+
+            <div class="resume-item">
+              <span class="year">2022 - 2024</span>
+              <h4>Intermediate Education</h4>
+              <p>ABC College</p>
+            </div>
+
+            <div class="resume-item">
+              <span class="year">2020 - 2022</span>
+              <h4>Secondary Education</h4>
+              <p>School Name</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="col-lg-6">
+          <div class="resume-card">
+            <h3><i class="fa-solid fa-briefcase"></i> Experience</h3>
+
+            <div class="resume-item">
+              <span class="year">2025 - Present</span>
+              <h4>Frontend Developer</h4>
+              <p>Freelance Web Development & Personal Projects</p>
+            </div>
+
+            <div class="resume-item">
+              <span class="year">2024 - 2025</span>
+              <h4>Web Designer Intern</h4>
+              <p>Creative Digital Agency</p>
+            </div>
+
+            <div class="resume-item">
+              <span class="year">2023 - 2024</span>
+              <h4>UI/UX Practice Projects</h4>
+              <p>Landing Pages, Portfolio, E-commerce UI</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="col-12">
+          <div class="resume-card">
+            <h3><i class="fa-solid fa-code"></i> Professional Skills</h3>
+
+            <div class="skills-grid">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Wordpres</span>
+              <span>Bootstrap</span>
+              <span>Responsive Design</span>
+              <span>UI/UX Design</span>
+              <span>SEO Basics</span>
+              <span>Git & GitHub</span>
+              <span>Figma</span>
+              <span>Photoshop</span>
+              <span>Web Performance</span>
+            </div>
+
+          </div>
+        </div>
+
+        
+
+      </div>
+    </div>
+  </section>
+
+<section id="services" class="service">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12 mb-3">
+				<div class="about-main">
+					<div class="h5">
+						<h5>Services</h5>
+					</div>
+					<h2 class="main-head">Services</h2>
+					<p>I provide professional web development services including responsive website design, modern UI/UX, and clean front-end development. I focus on creating fast, user-friendly, and visually attractive websites that work smoothly on all devices. My goal is to deliver high-quality solutions that help individuals and businesses grow online.</p>
+				</div>
+			</div>
+			 <div class="row">
+
+     <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="service-card">
+        <div class="icon">
+						<i class="bi bi-stack"></i>
+        </div>
+        <h3>Digital Solutions</h3>
+        <p>
+         We provide innovative digital solutions to help businesses grow and succeed online. Our focus is on creating modern, user-friendly, and effective web experiences.
+        </p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+
+ <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="service-card">
+        <div class="icon">
+        	<i class="bi bi-shield-check"></i>
+        </div>
+        <h3>Secure Systems</h3>
+        <p>
+         We build secure and reliable systems to protect your data and ensure safe online operations. Our focus is on strong security, performance, and trust.
+        </p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+
+ <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="service-card">
+        <div class="icon">
+        	<i class="bi bi-graph-up"></i>
+        </div>
+        <h3>Growth Strategy</h3>
+        <p>
+         We create effective growth strategies to help businesses expand and achieve their goals. Our focus is on smart planning, performance, and long-term success.
+        </p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+
+ <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="service-card">
+        <div class="icon">
+        	<i class="bi bi-cpu"></i>
+        </div>
+        <h3>AI Integration</h3>
+        <p>
+         We integrate AI-powered solutions to automate processes and improve efficiency. Our focus is on smart technology that enhances user experience.
+        </p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+
+ <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="service-card">
+        <div class="icon">
+        	<i class="bi bi-cloud-arrow-up"></i>
+        </div>
+        <h3>Cloud Services</h3>
+        <p>
+          We provide reliable cloud services to store, manage, and access your data securely from anywhere. Our focus is on scalability, operations.
+        </p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+
+ <div class="col-lg-4 col-md-6 col-sm-12">
+      <div class="service-card">
+        <div class="icon">
+        	<i class="bi bi-gear"></i>	
+        </div>
+        <h3>Process Automation</h3>
+        <p>
+          We provide reliable cloud services to store, manage, and access your data securely from anywhere. Our focus is on scalability, performance, and smooth operations.
+        </p>
+        <a href="#">Learn More →</a>
+      </div>
+    </div>
+  </div>
+
+		</div>
+	</div>
+</section>
+
+<section id="portfolio" class="portfolio">
+	<div class="container">
+  <h2 class="text-center mb-4">My Portfolio</h2>
+
+  <!-- Buttons -->
+  <div class="filter-buttons text-center mb-4">
+    <button class="active" onclick="filterSelection('all')">All Work</button>
+    <button onclick="filterSelection('creative')">Creative</button>
+    <button onclick="filterSelection('digital')">Digital</button>
+    <button onclick="filterSelection('strategy')">Strategy</button>
+    <button onclick="filterSelection('development')">Development</button>
+  </div>
+
+  <!-- Portfolio Items -->
+  <div class="row">
+
+    <!-- Creative -->
+    <div class="col-lg-4 col-md-6 col-sm-12 filter-item creative">
+     <div class="card-box">
+  <img src="assets/image/image6.jpg" alt="image">
+  <div class="overlay">
+    <h4>Project Title</h4>
+    <p>Short description of project</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+    </div>
+    <div class="col-lg-4 col-md-6 col-sm-12 filter-item creative">
+      <div class="card-box">
+  <img src="assets/image/image7.jpg" alt="image">
+  <div class="overlay">
+    <h4>Project Title</h4>
+    <p>Short description of project</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+    </div>
+
+    <!-- Digital -->
+   <div class="col-lg-4 col-md-6 col-sm-12 filter-item creative">
+      <div class="card-box">
+  <img src="assets/image/image7.jpg" alt="image">
+  <div class="overlay">
+    <h4>Project Title</h4>
+    <p>Short description of project</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+    </div>
+
+    <!-- Strategy -->
+    <div class="col-lg-4 col-md-6 col-sm-12 filter-item strategy">
+      <div class="card-box">
+      	<div class="card-box">
+  <img src="assets/image/image9.jpg" alt="image">
+  <div class="overlay">
+    <h4>Project Title</h4>
+    <p>Short description of project</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+      </div>
+    </div>
+    <div class="col-lg-4 col-md-6 col-sm-12 filter-item strategy">
+      <div class="card-box">
+      	<div class="card-box">
+  <img src="assets/image/image10.jpg" alt="image">
+  <div class="overlay">
+    <h4>Project Title</h4>
+    <p>Short description of project</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+      </div>
+    </div>
+
+    <!-- Development -->
+    <div class="col-lg-4 col-md-6 col-sm-12 filter-item development">
+      <div class="card-box">
+      	<div class="card-box">
+  <img src="assets/image/image11	.jpg" alt="image">
+  <div class="overlay">
+    <h4>Project Title</h4>
+    <p>Short description of project</p>
+    <a href="#">View Project</a>
+  </div>
+</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12 ">
+				<div class="about-main">
+					<div class="h5">
+						<h5>Contact</h5>
+					</div>
+					<h2 class="main-head">Contact</h2>
+					<p>If you have any questions, project ideas, or business inquiries, don’t hesitate to contact me. I’m available to help you build modern, user-friendly, and efficient digital solutions.</p>
+				</div>
+				<div class="row align-items-center">
+				
+
+<div class="col-md-6">
+
+
+<div class="contact-box">
+
+
+
+
+<form action="send.php" method="POST">
+<label>Name</label>
+
+<input type="text" 
+class="form-control"
+name="name"
+placeholder="Enter your name"
+required>
+
+<label>Email</label>
+
+<input type="email"
+class="form-control"
+name="email"
+placeholder="Enter your email"
+required>
+<label>Subject</label>
+
+<input type="text"
+class="form-control"
+name="subject"
+placeholder="Enter subject"
+required>
+
+<label>Message</label>
+<textarea 
+class="form-control"
+name="message"
+placeholder="Write your message"
+required></textarea>
+<button class="btn btn-primary w-100 mt-3">Submit</button>
+</form>
+</div>
+</div>
+
+
+
+
+
+
+					<div class="col-md-6">
+						<div class="map">
+						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14018.646486183326!2d77.28966844216744!3d28.549888861355065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce41a919c3be3%3A0xa06554fe72ffce96!2sShaheen%20Bagh%2C%20Block%20A%2C%20Jamia%20Nagar%2C%20Okhla%2C%20New%20Delhi%2C%20Delhi%20110025!5e0!3m2!1sen!2sin!4v1777568449491!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<div class="line-ais"></div>
+<section class="footer">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-5 col-md-6 mb-5">
+				<div class="logo">
+					  <img src="assets/image/image99.png" alt="logo">
+				</div>
+				<div class="content-footer">
+					<p>Passionate about building modern and responsive websites.
+						Focused on creating clean, user-friendly digital experiences.</p>
+				</div>
+				<div class="footer-icon">	
+						<a href="https://x.com/waqar_9005"><i class="bi bi-twitter-x"></i></a>
+						<a href="https://www.facebook.com/profile.php?id=100083102063645"><i class="bi bi-facebook"></i></a>
+								<a href="https://www.instagram.com/waqar_9005/" target="_blank">
+							<i class="bi bi-instagram"></i>
+								</a>
+						<a href="https://www.linkedin.com/in/vakar-ahmad-5a8828383?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="bi bi-linkedin"></i></a>
+				</div>			
+			</div>
+
+			<div class="col-lg-2 col-md-6 mb-5">
+				<div class="link-footer">
+					<h5>Useful Links</h5>
+					<ul class="footer-liks">
+						<li><a href="#">Home</a></li>
+						<li><a href="#about">About</a></li>
+						<li><a href="#resume">Resume</a></li>
+						<li><a href="#service">Service</a></li>
+						<li><a href="#contact">Contact</a></li>
+						<li><a href="#portfolio">Portfolio</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="col-lg-2 col-md-6 mb-5">
+				<div class="link-footer">
+					<h5>Our Services</h5>
+					<ul class="footer-liks">
+						<li><a href="#about">Web Design</a></li>
+						<li><a href="#about">Web Development</a></li>
+						<li><a href="#about">Product Management</a></li>
+						<li><a href="#about">Marketing</a></li>
+						<li><a href="#about">Graphic Design</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="col-lg-3 col-md-6 mb-5">
+				<div class="footer-contact">
+					<h5>Contact Us</h5>
+					<p>Jasola Vihar,Saheen Bagh,Delhi</p>
+				</div>
+				<div class="email-contact">
+					<a href="tel:+9005894413">9005894413</a>
+					<a href="mailto:vakar.tech98@gmail.com">vakar.tech98@gmail.com</a>
+				</div>
+			</div>
+
+
+		</div>
+	</div>
+</section>
+
+	<!---- bootstrp js---->
+	<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<!-- Typed JS -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+
+function openImage(){
+document.getElementById("popup").style.display="flex";
+}
+function closeImage(){
+document.getElementById("popup").style.display="none";
+}
+
+document.addEventListener("DOMContentLoaded", function(){
+
+let typedElement = document.querySelector(".typed");
+
+let items = typedElement.getAttribute("data-typed-items");
+
+items = items.split(",");
+
+new Typed(".typed",{
+strings: items,
+typeSpeed:100,
+backSpeed:50,
+backDelay:1500,
+loop:true
+});
+
+});
+
+</script>
+	<script>
+		
+document.querySelectorAll('.toggle-dropdown').forEach(function(icon){
+  icon.addEventListener('click', function(e){
+    e.preventDefault();
+    let dropdown = this.parentElement.nextElementSibling;
+    dropdown.classList.toggle('active');
+  });
+});
+</script>
+
+<script>
+window.addEventListener("load", function () {
+  const bars = document.querySelectorAll(".progress");
+
+  bars.forEach((bar, index) => {
+    setTimeout(() => {
+      bar.style.width = bar.getAttribute("data-width");
+    }, index * 300); // delay effect
+  });
+});
+</script>
+	<script>
+filterSelection("all")
+
+function filterSelection(category) {
+  let items = document.getElementsByClassName("filter-item");
+
+  for (let i = 0; i < items.length; i++) {
+    items[i].style.display = "none";
+
+    if (category === "all" || items[i].classList.contains(category)) {
+      items[i].style.display = "block";
+    }
+  }
+
+  // Active button change
+  let btns = document.querySelectorAll(".filter-buttons button");
+  btns.forEach(btn => btn.classList.remove("active"));
+  event.target.classList.add("active");
+}
+</script>
+<script>
+/* Main dropdown */
+document.getElementById("mainDropdown").onclick = function(e){
+  e.preventDefault();
+  document.querySelector(".dropdown-menu-mobile").classList.toggle("show-menu");
+}
+
+/* Sub dropdown */
+document.querySelector(".sub-toggle").onclick = function(e){
+  e.preventDefault();
+  document.querySelector(".sub-menu").classList.toggle("show-menu");
+}
+</script>
+
+
+
+</body>
+</html>
